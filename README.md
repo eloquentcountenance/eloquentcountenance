@@ -1,6 +1,6 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=eloquentcountenance&color=39b893&label=ᶻ𝗓𐰁)
+![](https://komarev.com/ghpvc/?username=eloquentcountenance&color=000078&label=ᶻ𝗓𐰁)
 
 <img width="50%" height ="50%" alt="image" src="https://files.catbox.moe/pbf80t.png" />
 
