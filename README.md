@@ -2,7 +2,7 @@
 
 ![](https://komarev.com/ghpvc/?username=eloquentcountenance&color=000078&label=ᶻ𝗓𐰁)
 
-<img width="50%" height ="50%" alt="image" src="https://files.catbox.moe/pbf80t.png" />
+<img width="60%" height ="50%" alt="image" src="https://files.catbox.moe/pbf80t.png" />
 
 <div align="center">
   
