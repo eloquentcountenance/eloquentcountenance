@@ -1,7 +1,9 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=eloquentcountenance&color=41676f&label=ᶻ𝗓𐰁)
+![](https://komarev.com/ghpvc/?username=eloquentcountenance&color=39b893&label=ᶻ𝗓𐰁)
 
-catbox is WILDLY buggy so fuck all of u
+<img width="50%" height ="50%" alt="image" src="https://files.catbox.moe/pbf80t.png" />
 
-[straw](https://s01verbullet.straw.page) ‎ ‎  [ata](https://mushroomoasis.atabook.org) ‎ ‎  [palestine](https://arab.org/click-to-help/palestine/)
+<div align="center">
+  
+<a href="https://s01verbullet.straw.page"> <img width="20%" height="20%" alt="image" src="https://files.catbox.moe/aecb40.webp" /> ‎<a href="https://mushroomoasis.atabook.org"> <img width="20%" height ="20%" alt="image" src="https://files.catbox.moe/1seria.webp" /> <a href="https://arab.org/click-to-help/palestine/"> <img width="20%" height ="20%" alt="image" src="https://files.catbox.moe/tyzedu.webp" />
